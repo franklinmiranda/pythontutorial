@@ -36,3 +36,20 @@ print(cubes)
 print(id(squares))
 print(id(cubes))
 print(id(squares) == id(cubes))
+
+squares[1:3] = [34, 56]
+print(squares)
+
+print(len(squares))
+
+nested_list = [squares, cubes]
+print(nested_list)
+
+nested_list = [[1,2,3,4,5],[6,7,8,9]]
+print(nested_list)
+
+a, b = 0, 1
+
+while a < 10:
+    print(a)
+    a, b = b, a+b
