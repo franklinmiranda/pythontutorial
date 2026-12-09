@@ -8,3 +8,4 @@ n_string = "Worder"
 
 for s in n_string:
     print(s)
+
